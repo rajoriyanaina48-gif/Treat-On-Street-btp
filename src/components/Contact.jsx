@@ -1,10 +1,11 @@
-import { ArrowRight, ChevronRight, Facebook, Instagram, Mail, MapPin, Phone, Youtube } from 'lucide-react'
+import { ArrowRight, ChevronRight, Mail, MapPin, Phone } from 'lucide-react'
+import { FacebookIcon, InstagramIcon, YouTubeIcon } from './BrandIcons'
 import { address, email, mapUrl, phone as phoneNumber, socials, whatsapp } from '../constants'
 import { btnWhatsAppSolid, em, heading, kicker, section } from '../ui'
 
 const row = 'flex items-center gap-4 border-b border-white/10 py-4 text-[#f2f4fb]'
 const badge = 'grid size-10 shrink-0 place-items-center rounded-full bg-white/10 text-[#a8b8e6]'
-const socialIcons = { Instagram, Facebook, YouTube: Youtube }
+const socialIcons = { Instagram: InstagramIcon, Facebook: FacebookIcon, YouTube: YouTubeIcon }
 
 export default function Contact() {
     return <section id="contact" className={`${section} bg-[#2f3546]`}>

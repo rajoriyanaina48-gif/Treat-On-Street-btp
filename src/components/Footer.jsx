@@ -1,4 +1,5 @@
-import { Facebook, Instagram, Mail, MapPin, Phone, Youtube } from 'lucide-react'
+import { Mail, MapPin, Phone } from 'lucide-react'
+import { FacebookIcon, InstagramIcon, YouTubeIcon } from './BrandIcons'
 import logo from '../assets/treat-on-street-official-logo.png'
 import { UPI, address, email, mapUrl, nav, phone as phoneNumber, socials, whatsapp } from '../constants'
 import { padX } from '../ui'
@@ -8,7 +9,7 @@ const link = 'text-[11.5px] leading-[1.7] text-[#aab3c9] transition hover:text-w
 const socialBtn = 'grid size-9 place-items-center rounded-full border border-white/15 bg-white/5 text-[#d5dcf0] transition duration-300 hover:-translate-y-0.5 hover:border-[#a8b8e6]/50 hover:bg-white hover:text-[#1f2432]'
 const contactRow = 'group flex items-start gap-2.5 text-[11.5px] leading-[1.7] text-[#aab3c9] transition hover:text-white'
 
-const socialIcons = { Instagram, Facebook, YouTube: Youtube }
+const socialIcons = { Instagram: InstagramIcon, Facebook: FacebookIcon, YouTube: YouTubeIcon }
 
 export default function Footer() {
     return <footer className={`${padX} border-t border-white/10 bg-[#1f2432] pb-6 pt-12 md:pt-14`}>

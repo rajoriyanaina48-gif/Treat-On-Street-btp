@@ -27,7 +27,7 @@ export default function Contact() {
             <div>
                 <a href={`tel:+91${phoneNumber}`} className={row}>
                     <span className={badge}><Phone size={18} /></span>
-                    <div className="flex flex-1 flex-col gap-1"><small className="text-[9px] tracking-[.13em] text-[#8e97ad]">CALL US</small><b className="font-[Manrope] text-[13px] font-bold">+91 96679 72610</b></div>
+                    <div className="flex flex-1 flex-col gap-1"><small className="text-[9px] tracking-[.13em] text-[#8e97ad]">CALL US</small><b className="font-[Manrope] text-[13px] font-bold">+91 98879 72610</b></div>
                     <ChevronRight size={15} className="text-[#a8b8e6]" />
                 </a>
                 <a href={`mailto:${email}`} className={row}>

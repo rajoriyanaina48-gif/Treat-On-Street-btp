@@ -46,7 +46,7 @@ export default function Footer() {
                 <div className="mt-4 flex flex-col gap-3.5">
                     <a href={`tel:+91${phoneNumber}`} className={contactRow}>
                         <Phone size={14} className="mt-0.5 shrink-0 text-[#a8b8e6]" />
-                        +91 96679 72610
+                        +91 98879 72610
                     </a>
                     <a href={`mailto:${email}`} className={contactRow}>
                         <Mail size={14} className="mt-0.5 shrink-0 text-[#a8b8e6]" />

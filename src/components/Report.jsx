@@ -25,7 +25,7 @@ export default function Report() {
                     <AlertCircle className="shrink-0" />
                     <span className="flex flex-col gap-1.5 text-[#aab3c9]">
                         <b className="font-[Manrope] text-xs font-bold text-[#f2f4fb]">For emergencies</b>
-                        <small className="text-[10px] leading-[1.6] text-[#8e97ad]">Call +91 96679 72610. A form submission does not guarantee immediate rescue or dispatch.</small>
+                        <small className="text-[10px] leading-[1.6] text-[#8e97ad]">Call +9198879 72610. A form submission does not guarantee immediate rescue or dispatch.</small>
                     </span>
                 </div>
                 <a className={`${textLink} mt-6`} href={whatsapp()} target="_blank" rel="noreferrer">Open WhatsApp directly <ArrowRight size={16} /></a>

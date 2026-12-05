@@ -52,7 +52,7 @@ There is no real-time rescue dispatch, login, admin dashboard, payment gateway, 
 - Name: Treat on Street Trust
 - Location: Bharatpur, Rajasthan
 - UPI ID: TREATONSTREET@SBI
-- Contact: +91 96679 72610
+- Contact: +91 98879 72610
 - Email: treatonstreet766@gmail.com
 - Instagram: https://www.instagram.com/treatonstreetbtp?cnvx=MTJhc25hOXZ4a2N4Mw==
 - YouTube: https://youtube.com/@treatonstreetbtp?si=zrOyiMyL9HV3Yd_w

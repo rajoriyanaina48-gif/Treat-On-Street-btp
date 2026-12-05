@@ -1,5 +1,6 @@
 export const UPI = 'TREATONSTREET@SBI'
-export const phone = '9667972610'
+export const phone = '9887972610'
+export const phoneDisplay = `+91 ${phone.slice(0, 5)} ${phone.slice(5)}`
 export const email = 'treatonstreet766@gmail.com'
 export const address = 'Bharatpur, Rajasthan 321001'
 export const mapUrl = 'https://www.google.com/maps/search/?api=1&query=Treat%20on%20Street%20Trust%20Bharatpur'

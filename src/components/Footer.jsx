@@ -1,7 +1,7 @@
 import { Mail, MapPin, Phone } from 'lucide-react'
 import { FacebookIcon, InstagramIcon, YouTubeIcon } from './BrandIcons'
 import logo from '../assets/treat-on-street-official-logo.png'
-import { UPI, address, email, mapUrl, nav, phone as phoneNumber, socials, whatsapp } from '../constants'
+import { UPI, address, email, mapUrl, nav, phone as phoneNumber, phoneDisplay, socials, whatsapp } from '../constants'
 import { padX } from '../ui'
 
 const columnHead = 'text-[9px] font-extrabold uppercase tracking-[.2em] text-[#8e9bc4]'
@@ -46,7 +46,7 @@ export default function Footer() {
                 <div className="mt-4 flex flex-col gap-3.5">
                     <a href={`tel:+91${phoneNumber}`} className={contactRow}>
                         <Phone size={14} className="mt-0.5 shrink-0 text-[#a8b8e6]" />
-                        +91 98879 72610
+                        {phoneDisplay}
                     </a>
                     <a href={`mailto:${email}`} className={contactRow}>
                         <Mail size={14} className="mt-0.5 shrink-0 text-[#a8b8e6]" />
